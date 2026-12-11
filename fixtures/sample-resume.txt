@@ -1,0 +1,23 @@
+Jordan Lee
+Full Stack Developer
+
+Summary
+Full stack developer with 4 years of experience building backend services and web platforms in production.
+
+Skills
+Java, Spring Boot, React, TypeScript, JavaScript, PostgreSQL, MongoDB, Docker, AWS, Git, REST APIs, CI/CD
+
+Experience
+Full Stack Developer, Example Corp
+Built and deployed backend microservices with Java and Spring Boot, and integrated REST APIs used by a React frontend.
+Designed PostgreSQL database schemas and improved search performance.
+Automated deployment pipelines and maintained production monitoring.
+Mentored two junior developers and led code reviews.
+
+Projects
+Personal Budget Tracker
+Built a TypeScript web app with React and Node.js for tracking daily spending.
+
+Education
+Master's in Information Systems, Example University
+Bachelor's in Electronics Engineering, Example Institute

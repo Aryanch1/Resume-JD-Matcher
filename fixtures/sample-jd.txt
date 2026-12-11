@@ -1,0 +1,19 @@
+Software Engineer, Backend and AI Platform
+
+We are hiring a software engineer with 3 years of experience to build and scale backend services for our platform.
+
+Requirements
+Strong experience with Java, Spring Boot, React and TypeScript.
+Experience designing REST APIs and GraphQL services.
+Hands on work with PostgreSQL, Redis and MongoDB.
+Deployed services on AWS with Docker and Kubernetes.
+Experience with CI/CD pipelines, Git and unit testing.
+Interest in LLM and RAG systems is a plus.
+
+Responsibilities
+Design, develop and deploy production backend services and APIs.
+Improve performance, security and monitoring of the platform.
+Work in an agile team and mentor junior engineers.
+
+Education
+Bachelor's degree in Computer Science or a related field.
